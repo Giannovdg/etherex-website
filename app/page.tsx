@@ -494,9 +494,9 @@ export default function EtherexHomepage() {
             <div>
               <h4 className="font-semibold text-black mb-4">Contact</h4>
               <ul className="space-y-2 text-gray-600">
-                <li>hello@etherex.com</li>
-                <li>+1 (555) 123-4567</li>
-                <li>San Francisco, CA</li>
+                <li>x@monno.co.za</li>
+                <li>0739018378</li>
+                <li>Velddrif</li>
               </ul>
             </div>
           </div>
